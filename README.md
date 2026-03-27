@@ -27,4 +27,4 @@ Betty Johnson
 
 ## Key Rule
 Default argument values make function calls shorter and clearer when a common value is used frequently, while still allowing callers to override that value when needed.
-# Default_Function_Argument
+
